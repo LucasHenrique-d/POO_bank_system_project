@@ -74,7 +74,7 @@ git clone https://github.com/LucasHenrique-d/POO_bank_system_project
 ## 2. Acesse a pasta do projeto
 
 ```bash id="d76ywm"
-cd seu-repositorio
+cd POO_bank_system_project
 ```
 
 ---
